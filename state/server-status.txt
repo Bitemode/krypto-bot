@@ -1,11 +1,11 @@
-Server-Stand: 2026-11-29 17:00 CET
+Server-Stand: 2026-11-29 17:01 CET
 Laeuft seit:  2026-11-26 03:30:08
 
 --- Zeitplaene ---
-NEXT                            LEFT LAST                          PASSED UNIT              ACTIVATES
-Sun 2026-11-29 17:05:00 CET 4min 22s Sun 2026-11-29 17:00:19 CET  17s ago krypto-buch.timer krypto-buch.service
--                                  - Sun 2026-11-29 17:00:19 CET  17s ago krypto-lauf.timer krypto-lauf.service
--                                  - Sun 2026-11-29 17:00:37 CET 31ms ago krypto-sync.timer krypto-sync.service
+NEXT                            LEFT LAST                         PASSED UNIT              ACTIVATES
+Sun 2026-11-29 17:05:00 CET 3min 54s Sun 2026-11-29 17:00:19 CET 45s ago krypto-buch.timer krypto-buch.service
+Sun 2026-11-29 18:04:45 CET  1h 3min Sun 2026-11-29 17:00:37 CET 28s ago krypto-sync.timer krypto-sync.service
+-                                  - Sun 2026-11-29 17:00:19 CET 45s ago krypto-lauf.timer krypto-lauf.service
 
 3 timers listed.
 
