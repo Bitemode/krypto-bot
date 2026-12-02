@@ -1,11 +1,11 @@
-Server-Stand: 2026-12-02 19:03 CET
+Server-Stand: 2026-12-02 20:03 CET
 Laeuft seit:  2026-11-26 03:30:08
 
 --- Zeitplaene ---
 NEXT                            LEFT LAST                             PASSED UNIT              ACTIVATES
-Wed 2026-12-02 19:05:00 CET 1min 40s Wed 2026-12-02 19:00:19 CET 3min 0s ago krypto-buch.timer krypto-buch.service
-Thu 2026-12-03 09:30:00 CET      14h Wed 2026-12-02 17:00:19 CET 2h 3min ago krypto-lauf.timer krypto-lauf.service
--                                  - Wed 2026-12-02 19:03:19 CET    36ms ago krypto-sync.timer krypto-sync.service
+Wed 2026-12-02 20:05:00 CET 1min 40s Wed 2026-12-02 20:00:19 CET 3min 0s ago krypto-buch.timer krypto-buch.service
+Thu 2026-12-03 09:30:00 CET      13h Wed 2026-12-02 17:00:19 CET 3h 3min ago krypto-lauf.timer krypto-lauf.service
+-                                  - Wed 2026-12-02 20:03:19 CET    39ms ago krypto-sync.timer krypto-sync.service
 
 3 timers listed.
 
@@ -24,18 +24,18 @@ Thu 2026-12-03 09:30:00 CET      14h Wed 2026-12-02 17:00:19 CET 2h 3min ago kry
 2026-12-02T17:01:07+01:00 bot1 systemd[863]: krypto-lauf.service: Consumed 4.106s CPU time.
 
 --- letzte Meldungen: krypto-buch ---
-2026-12-02T18:45:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-02T18:45:31+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-02T18:45:31+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.303s CPU time.
-2026-12-02T18:50:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-02T18:50:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-02T18:50:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.324s CPU time.
-2026-12-02T18:55:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-02T18:55:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-02T18:55:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.301s CPU time.
-2026-12-02T19:00:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-02T19:00:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-02T19:00:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.358s CPU time.
+2026-12-02T19:45:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-02T19:45:31+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-02T19:45:31+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.360s CPU time.
+2026-12-02T19:50:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-02T19:50:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-02T19:50:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.363s CPU time.
+2026-12-02T19:55:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-02T19:55:30+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-02T19:55:30+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.344s CPU time.
+2026-12-02T20:00:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-02T20:00:33+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-02T20:00:33+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.323s CPU time.
 
 --- Speicher ---
 /dev/sda1        38G  3.0G   33G   9% /
