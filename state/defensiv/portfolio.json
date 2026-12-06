@@ -1,5 +1,5 @@
 {
-  "cash": 9084.762881954071,
+  "cash": 9145.863210130514,
   "positions": {
     "ATOM-EUR": {
       "market": "ATOM-EUR",
@@ -8,14 +8,6 @@
       "entry_date": "2026-10-11",
       "high_water": 1.8056,
       "last_price": 1.8056
-    },
-    "COMP-EUR": {
-      "market": "COMP-EUR",
-      "units": 5.64655510480882,
-      "entry_price": 22.823999999999998,
-      "entry_date": "2026-10-21",
-      "high_water": 22.823999999999998,
-      "last_price": 22.823999999999998
     },
     "MEW-EUR": {
       "market": "MEW-EUR",
@@ -289,7 +281,7 @@
     ],
     [
       "2026-12-06",
-      9591.78
+      9524.01
     ]
   ],
   "day_start_equity": 9591.784345485157,
@@ -313,7 +305,7 @@
       10000.0
     ]
   ],
-  "realized_pnl": -398.914921926607,
+  "realized_pnl": -466.69156746232164,
   "created": "2026-10-01T12:13:09.356698+00:00",
   "last_rebalance": "2026-11-30"
 }
