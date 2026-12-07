@@ -1,11 +1,11 @@
-Server-Stand: 2026-12-07 01:01 CET
+Server-Stand: 2026-12-07 02:02 CET
 Laeuft seit:  2026-11-26 03:30:08
 
 --- Zeitplaene ---
-NEXT                        LEFT LAST                             PASSED UNIT              ACTIVATES
-Mon 2026-12-07 08:00:00 CET   6h Sun 2026-12-06 20:55:19 CET 4h 6min ago krypto-buch.timer krypto-buch.service
-Mon 2026-12-07 09:30:00 CET   8h Sun 2026-12-06 17:00:19 CET      8h ago krypto-lauf.timer krypto-lauf.service
--                              - Mon 2026-12-07 01:01:19 CET    33ms ago krypto-sync.timer krypto-sync.service
+NEXT                            LEFT LAST                             PASSED UNIT              ACTIVATES
+Mon 2026-12-07 08:00:00 CET 5h 57min Sun 2026-12-06 20:55:19 CET 5h 7min ago krypto-buch.timer krypto-buch.service
+Mon 2026-12-07 09:30:00 CET       7h Sun 2026-12-06 17:00:19 CET      9h ago krypto-lauf.timer krypto-lauf.service
+-                                  - Mon 2026-12-07 02:02:19 CET    40ms ago krypto-sync.timer krypto-sync.service
 
 3 timers listed.
 
@@ -38,4 +38,4 @@ Mon 2026-12-07 09:30:00 CET   8h Sun 2026-12-06 17:00:19 CET      8h ago krypto-
 2026-12-06T20:55:33+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.204s CPU time.
 
 --- Speicher ---
-/dev/sda1        38G  3.0G   33G   9% /
+/dev/sda1        38G  3.1G   33G   9% /
