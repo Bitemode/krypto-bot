@@ -1,11 +1,11 @@
-Server-Stand: 2026-12-09 19:04 CET
+Server-Stand: 2026-12-09 20:04 CET
 Laeuft seit:  2026-11-26 03:30:08
 
 --- Zeitplaene ---
 NEXT                        LEFT LAST                             PASSED UNIT              ACTIVATES
-Wed 2026-12-09 19:05:00 CET  40s Wed 2026-12-09 19:00:19 CET 4min 0s ago krypto-buch.timer krypto-buch.service
-Thu 2026-12-10 09:30:00 CET  14h Wed 2026-12-09 17:00:19 CET 2h 4min ago krypto-lauf.timer krypto-lauf.service
--                              - Wed 2026-12-09 19:04:19 CET    36ms ago krypto-sync.timer krypto-sync.service
+Wed 2026-12-09 20:05:00 CET  40s Wed 2026-12-09 20:00:19 CET 4min 0s ago krypto-buch.timer krypto-buch.service
+Thu 2026-12-10 09:30:00 CET  13h Wed 2026-12-09 17:00:19 CET 3h 4min ago krypto-lauf.timer krypto-lauf.service
+-                              - Wed 2026-12-09 20:04:19 CET    40ms ago krypto-sync.timer krypto-sync.service
 
 3 timers listed.
 
@@ -24,18 +24,18 @@ Thu 2026-12-10 09:30:00 CET  14h Wed 2026-12-09 17:00:19 CET 2h 4min ago krypto-
 2026-12-09T17:01:02+01:00 bot1 systemd[863]: krypto-lauf.service: Consumed 3.998s CPU time.
 
 --- letzte Meldungen: krypto-buch ---
-2026-12-09T18:45:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-09T18:45:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-09T18:45:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.177s CPU time.
-2026-12-09T18:50:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-09T18:50:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-09T18:50:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.187s CPU time.
-2026-12-09T18:55:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-09T18:55:31+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-09T18:55:31+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.201s CPU time.
-2026-12-09T19:00:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-09T19:00:31+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-09T19:00:31+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.223s CPU time.
+2026-12-09T19:45:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-09T19:45:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-09T19:45:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.209s CPU time.
+2026-12-09T19:50:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-09T19:50:33+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-09T19:50:33+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.169s CPU time.
+2026-12-09T19:55:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-09T19:55:33+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-09T19:55:33+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.247s CPU time.
+2026-12-09T20:00:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-09T20:00:32+01:00 bot1 systemd[863]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-09T20:00:32+01:00 bot1 systemd[863]: krypto-buch.service: Consumed 2.183s CPU time.
 
 --- Speicher ---
 /dev/sda1        38G  3.2G   33G   9% /
