@@ -21,3 +21,9 @@ To github.com:Bitemode/krypto-bot.git
  ! [remote rejected] main -> main (failure)
 error: failed to push some refs to 'github.com:Bitemode/krypto-bot.git'
 2026-11-05T17:05:22+01:00 Hochladen gescheitert, naechster Versuch beim naechsten Abgleich
+remote: fatal error in commit_refs_rules        
+To github.com:Bitemode/krypto-bot.git
+ ! [remote rejected] main -> main (fatal error in commit_refs_rules
+)
+error: failed to push some refs to 'github.com:Bitemode/krypto-bot.git'
+2026-12-10T04:02:28+01:00 Hochladen gescheitert, naechster Versuch beim naechsten Abgleich
