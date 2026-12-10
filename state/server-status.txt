@@ -1,17 +1,15 @@
-Server-Stand: 2026-12-10 17:00 CET
+Server-Stand: 2026-12-10 17:02 CET
 Laeuft seit:  2026-11-26 03:30:08
 
 --- Zeitplaene ---
-NEXT                           LEFT LAST                           PASSED UNIT              ACTIVATES
-Thu 2026-12-10 17:01:30 CET     34s Thu 2026-12-10 16:04:19 CET 56min ago krypto-sync.timer krypto-sync.service
-Thu 2026-12-10 17:05:00 CET 4min 3s Thu 2026-12-10 17:00:19 CET   36s ago krypto-buch.timer krypto-buch.service
--                                 - Thu 2026-12-10 17:00:19 CET   36s ago krypto-lauf.timer krypto-lauf.service
+NEXT                            LEFT LAST                             PASSED UNIT              ACTIVATES
+Thu 2026-12-10 17:05:00 CET 2min 40s Thu 2026-12-10 17:00:19 CET 2min 0s ago krypto-buch.timer krypto-buch.service
+Fri 2026-12-11 09:30:00 CET      16h Thu 2026-12-10 17:00:19 CET 2min 0s ago krypto-lauf.timer krypto-lauf.service
+-                                  - Thu 2026-12-10 17:02:19 CET    33ms ago krypto-sync.timer krypto-sync.service
 
 3 timers listed.
 
 --- letzte Meldungen: krypto-lauf ---
-2026-12-08T17:01:15+01:00 bot1 systemd[863]: Finished krypto-lauf.service - Krypto-Bot Handelslauf (Papier).
-2026-12-08T17:01:15+01:00 bot1 systemd[863]: krypto-lauf.service: Consumed 4.170s CPU time.
 2026-12-09T09:30:19+01:00 bot1 systemd[863]: Starting krypto-lauf.service - Krypto-Bot Handelslauf (Papier)...
 2026-12-09T09:30:48+01:00 bot1 systemd[863]: Finished krypto-lauf.service - Krypto-Bot Handelslauf (Papier).
 2026-12-09T09:30:48+01:00 bot1 systemd[863]: krypto-lauf.service: Consumed 4.159s CPU time.
@@ -22,6 +20,8 @@ Thu 2026-12-10 17:05:00 CET 4min 3s Thu 2026-12-10 17:00:19 CET   36s ago krypto
 2026-12-10T09:30:53+01:00 bot1 systemd[863]: Finished krypto-lauf.service - Krypto-Bot Handelslauf (Papier).
 2026-12-10T09:30:53+01:00 bot1 systemd[863]: krypto-lauf.service: Consumed 4.090s CPU time.
 2026-12-10T17:00:19+01:00 bot1 systemd[863]: Starting krypto-lauf.service - Krypto-Bot Handelslauf (Papier)...
+2026-12-10T17:01:00+01:00 bot1 systemd[863]: Finished krypto-lauf.service - Krypto-Bot Handelslauf (Papier).
+2026-12-10T17:01:00+01:00 bot1 systemd[863]: krypto-lauf.service: Consumed 4.271s CPU time.
 
 --- letzte Meldungen: krypto-buch ---
 2026-12-10T16:45:19+01:00 bot1 systemd[863]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
