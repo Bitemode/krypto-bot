@@ -1,11 +1,11 @@
-Server-Stand: 2026-12-16 19:04 CET
+Server-Stand: 2026-12-16 20:03 CET
 Laeuft seit:  2026-12-11 03:30:09
 
 --- Zeitplaene ---
-NEXT                        LEFT LAST                              PASSED UNIT              ACTIVATES
-Wed 2026-12-16 19:05:00 CET   7s Wed 2026-12-16 19:00:22 CET 4min 30s ago krypto-buch.timer krypto-buch.service
-Thu 2026-12-17 09:30:00 CET  14h Wed 2026-12-16 17:00:22 CET  2h 4min ago krypto-lauf.timer krypto-lauf.service
--                              - Wed 2026-12-16 19:04:52 CET     28ms ago krypto-sync.timer krypto-sync.service
+NEXT                           LEFT LAST                              PASSED UNIT              ACTIVATES
+Wed 2026-12-16 20:05:00 CET 1min 7s Wed 2026-12-16 20:00:22 CET 3min 30s ago krypto-buch.timer krypto-buch.service
+Thu 2026-12-17 09:30:00 CET     13h Wed 2026-12-16 17:00:22 CET  3h 3min ago krypto-lauf.timer krypto-lauf.service
+-                                 - Wed 2026-12-16 20:03:52 CET     28ms ago krypto-sync.timer krypto-sync.service
 
 3 timers listed.
 
@@ -24,18 +24,18 @@ Thu 2026-12-17 09:30:00 CET  14h Wed 2026-12-16 17:00:22 CET  2h 4min ago krypto
 2026-12-16T17:01:07+01:00 bot1 systemd[864]: krypto-lauf.service: Consumed 4.284s CPU time.
 
 --- letzte Meldungen: krypto-buch ---
-2026-12-16T18:45:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-16T18:45:34+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-16T18:45:34+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.185s CPU time.
-2026-12-16T18:50:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-16T18:50:35+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-16T18:50:35+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.187s CPU time.
-2026-12-16T18:55:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-16T18:55:36+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-16T18:55:36+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.209s CPU time.
-2026-12-16T19:00:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
-2026-12-16T19:00:34+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
-2026-12-16T19:00:34+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.300s CPU time.
+2026-12-16T19:45:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-16T19:45:34+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-16T19:45:34+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.210s CPU time.
+2026-12-16T19:50:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-16T19:50:35+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-16T19:50:35+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.186s CPU time.
+2026-12-16T19:55:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-16T19:55:34+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-16T19:55:34+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.216s CPU time.
+2026-12-16T20:00:22+01:00 bot1 systemd[864]: Starting krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht)...
+2026-12-16T20:00:35+01:00 bot1 systemd[864]: Finished krypto-buch.service - Krypto-Bot Orderbuch-Messer (misst nur, handelt nicht).
+2026-12-16T20:00:35+01:00 bot1 systemd[864]: krypto-buch.service: Consumed 2.249s CPU time.
 
 --- Speicher ---
 /dev/sda1        38G  3.2G   33G   9% /
