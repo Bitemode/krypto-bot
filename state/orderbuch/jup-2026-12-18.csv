@@ -14,3 +14,183 @@ zeit,markt,betrag_usdc,rundlauf_bps,impact_hin_bps,impact_rueck_bps,usdc_zurueck
 2026-12-18T07:00:34+00:00,WIF/USDC,100.0,32.59,0.71,31.88,99.6741,lite-v1,
 2026-12-18T07:00:34+00:00,WIF/USDC,500.0,57.5,18.76,38.81,497.1251,lite-v1,
 2026-12-18T07:00:34+00:00,WIF/USDC,2000.0,71.91,25.38,46.65,1985.6181,lite-v1,
+2026-12-18T07:05:33+00:00,SOL/USDC,100.0,1.1,0.44,0.65,99.989,lite-v1,
+2026-12-18T07:05:33+00:00,SOL/USDC,500.0,1.34,1.13,0.22,499.9329,lite-v1,
+2026-12-18T07:05:33+00:00,SOL/USDC,2000.0,1.82,1.14,0.67,1999.6368,lite-v1,
+2026-12-18T07:05:33+00:00,JUP/USDC,100.0,8.02,0.0,23.35,99.9198,lite-v1,
+2026-12-18T07:05:33+00:00,JUP/USDC,500.0,13.52,0.0,26.52,499.324,lite-v1,
+2026-12-18T07:05:33+00:00,JUP/USDC,2000.0,17.69,0.0,26.98,1996.4613,lite-v1,
+2026-12-18T07:05:33+00:00,BONK/USDC,100.0,5.58,0.0,16.6,99.9442,lite-v1,
+2026-12-18T07:05:33+00:00,BONK/USDC,500.0,9.03,0.0,18.27,499.5487,lite-v1,
+2026-12-18T07:05:33+00:00,BONK/USDC,2000.0,32.38,1.54,30.85,1993.5242,lite-v1,
+2026-12-18T07:05:33+00:00,JTO/USDC,100.0,65.95,0.0,70.28,99.3405,lite-v1,
+2026-12-18T07:05:33+00:00,JTO/USDC,500.0,83.64,4.66,79.02,495.818,lite-v1,
+2026-12-18T07:05:33+00:00,JTO/USDC,2000.0,138.55,30.61,108.28,1972.2892,lite-v1,
+2026-12-18T07:05:33+00:00,WIF/USDC,100.0,31.57,0.0,34.7,99.6843,lite-v1,
+2026-12-18T07:05:33+00:00,WIF/USDC,500.0,56.84,17.12,39.79,497.1578,lite-v1,
+2026-12-18T07:05:33+00:00,WIF/USDC,2000.0,72.59,23.89,48.82,1985.4811,lite-v1,
+2026-12-18T07:10:34+00:00,SOL/USDC,100.0,0.79,0.1,0.69,99.9921,lite-v1,
+2026-12-18T07:10:34+00:00,SOL/USDC,500.0,0.95,0.26,0.69,499.9525,lite-v1,
+2026-12-18T07:10:34+00:00,SOL/USDC,2000.0,1.95,0.62,1.33,1999.6095,lite-v1,
+2026-12-18T07:10:34+00:00,JUP/USDC,100.0,6.95,3.13,3.82,99.9305,lite-v1,
+2026-12-18T07:10:34+00:00,JUP/USDC,500.0,11.42,5.46,5.96,499.4291,lite-v1,
+2026-12-18T07:10:34+00:00,JUP/USDC,2000.0,12.8,5.75,7.06,1997.4393,lite-v1,
+2026-12-18T07:10:34+00:00,BONK/USDC,100.0,5.3,0.0,18.94,99.947,lite-v1,
+2026-12-18T07:10:34+00:00,BONK/USDC,500.0,8.56,0.0,20.6,499.5718,lite-v1,
+2026-12-18T07:10:34+00:00,BONK/USDC,2000.0,31.93,0.02,31.92,1993.6136,lite-v1,
+2026-12-18T07:10:34+00:00,JTO/USDC,100.0,66.42,0.0,73.06,99.3358,lite-v1,
+2026-12-18T07:10:34+00:00,JTO/USDC,500.0,83.89,2.24,81.67,495.8054,lite-v1,
+2026-12-18T07:10:34+00:00,JTO/USDC,2000.0,138.74,30.18,108.9,1972.2513,lite-v1,
+2026-12-18T07:10:34+00:00,WIF/USDC,100.0,19.24,0.0,30.03,99.8076,lite-v1,
+2026-12-18T07:10:34+00:00,WIF/USDC,500.0,57.7,0.0,65.82,497.1151,lite-v1,
+2026-12-18T07:10:34+00:00,WIF/USDC,2000.0,70.93,1.03,69.91,1985.8135,lite-v1,
+2026-12-18T07:15:34+00:00,SOL/USDC,100.0,1.2,0.7,0.0,99.988,lite-v1,
+2026-12-18T07:15:34+00:00,SOL/USDC,500.0,0.91,1.33,0.0,499.9547,lite-v1,
+2026-12-18T07:15:34+00:00,SOL/USDC,2000.0,1.62,1.44,0.18,1999.6766,lite-v1,
+2026-12-18T07:15:34+00:00,JUP/USDC,100.0,8.98,4.16,4.83,99.9102,lite-v1,
+2026-12-18T07:15:34+00:00,JUP/USDC,500.0,15.28,6.04,9.24,499.2362,lite-v1,
+2026-12-18T07:15:34+00:00,JUP/USDC,2000.0,18.09,8.39,9.71,1996.3821,lite-v1,
+2026-12-18T07:15:34+00:00,BONK/USDC,100.0,1.61,1.85,0.0,99.9839,lite-v1,
+2026-12-18T07:15:34+00:00,BONK/USDC,500.0,8.82,3.45,5.37,499.5592,lite-v1,
+2026-12-18T07:15:34+00:00,BONK/USDC,2000.0,32.43,18.3,14.16,1993.513,lite-v1,
+2026-12-18T07:15:34+00:00,JTO/USDC,100.0,66.35,0.0,68.28,99.3365,lite-v1,
+2026-12-18T07:15:34+00:00,JTO/USDC,500.0,82.93,6.77,76.21,495.8535,lite-v1,
+2026-12-18T07:15:34+00:00,JTO/USDC,2000.0,141.86,38.9,103.36,1971.6285,lite-v1,
+2026-12-18T07:15:34+00:00,WIF/USDC,100.0,23.06,4.33,18.74,99.7694,lite-v1,
+2026-12-18T07:15:34+00:00,WIF/USDC,500.0,57.11,6.98,50.16,497.1444,lite-v1,
+2026-12-18T07:15:34+00:00,WIF/USDC,2000.0,70.77,15.44,55.42,1985.845,lite-v1,
+2026-12-18T07:20:34+00:00,SOL/USDC,100.0,0.91,0.67,0.23,99.9909,lite-v1,
+2026-12-18T07:20:34+00:00,SOL/USDC,500.0,1.06,0.83,0.23,499.9468,lite-v1,
+2026-12-18T07:20:34+00:00,SOL/USDC,2000.0,2.84,1.93,0.9,1999.433,lite-v1,
+2026-12-18T07:20:34+00:00,JUP/USDC,100.0,11.56,10.62,0.95,99.8844,lite-v1,
+2026-12-18T07:20:34+00:00,JUP/USDC,500.0,14.31,13.2,1.11,499.2844,lite-v1,
+2026-12-18T07:20:34+00:00,JUP/USDC,2000.0,13.62,11.84,1.78,1997.2764,lite-v1,
+2026-12-18T07:20:34+00:00,BONK/USDC,100.0,5.14,0.0,12.85,99.9486,lite-v1,
+2026-12-18T07:20:34+00:00,BONK/USDC,500.0,8.41,0.0,15.29,499.5797,lite-v1,
+2026-12-18T07:20:34+00:00,BONK/USDC,2000.0,32.53,5.42,27.12,1993.4948,lite-v1,
+2026-12-18T07:20:34+00:00,JTO/USDC,100.0,66.94,50.42,16.61,99.3306,lite-v1,
+2026-12-18T07:20:34+00:00,JTO/USDC,500.0,84.13,59.15,25.13,495.7933,lite-v1,
+2026-12-18T07:20:34+00:00,JTO/USDC,2000.0,138.73,86.07,53.11,1972.254,lite-v1,
+2026-12-18T07:20:34+00:00,WIF/USDC,100.0,33.62,3.55,30.08,99.6638,lite-v1,
+2026-12-18T07:20:34+00:00,WIF/USDC,500.0,57.26,17.18,40.15,497.1371,lite-v1,
+2026-12-18T07:20:34+00:00,WIF/USDC,2000.0,71.96,24.39,47.68,1985.6081,lite-v1,
+2026-12-18T07:25:34+00:00,SOL/USDC,100.0,0.53,0.12,0.41,99.9947,lite-v1,
+2026-12-18T07:25:34+00:00,SOL/USDC,500.0,0.69,0.28,0.41,499.9656,lite-v1,
+2026-12-18T07:25:34+00:00,SOL/USDC,2000.0,0.96,0.39,0.57,1999.8074,lite-v1,
+2026-12-18T07:25:34+00:00,JUP/USDC,100.0,9.69,5.27,4.41,99.9031,lite-v1,
+2026-12-18T07:25:34+00:00,JUP/USDC,500.0,16.18,8.22,7.97,499.1911,lite-v1,
+2026-12-18T07:25:34+00:00,JUP/USDC,2000.0,18.62,9.91,8.72,1996.2758,lite-v1,
+2026-12-18T07:25:34+00:00,BONK/USDC,100.0,5.11,0.0,16.1,99.9489,lite-v1,
+2026-12-18T07:25:34+00:00,BONK/USDC,500.0,8.39,0.0,17.77,499.5806,lite-v1,
+2026-12-18T07:25:34+00:00,BONK/USDC,2000.0,32.21,3.2,29.02,1993.557,lite-v1,
+2026-12-18T07:25:34+00:00,JTO/USDC,100.0,66.35,0.0,76.78,99.3365,lite-v1,
+2026-12-18T07:25:34+00:00,JTO/USDC,500.0,83.68,0.0,85.25,495.8162,lite-v1,
+2026-12-18T07:25:34+00:00,JTO/USDC,2000.0,138.91,27.03,112.19,1972.2176,lite-v1,
+2026-12-18T07:25:34+00:00,WIF/USDC,100.0,32.55,0.0,32.8,99.6745,lite-v1,
+2026-12-18T07:25:34+00:00,WIF/USDC,500.0,56.64,5.47,51.2,497.1681,lite-v1,
+2026-12-18T07:25:34+00:00,WIF/USDC,2000.0,71.32,13.43,57.97,1985.7352,lite-v1,
+2026-12-18T07:30:34+00:00,SOL/USDC,100.0,0.61,0.61,0.0,99.9939,lite-v1,
+2026-12-18T07:30:34+00:00,SOL/USDC,500.0,0.91,0.91,0.0,499.9545,lite-v1,
+2026-12-18T07:30:34+00:00,SOL/USDC,2000.0,1.29,0.62,0.67,1999.7415,lite-v1,
+2026-12-18T07:30:34+00:00,JUP/USDC,100.0,5.57,6.98,0.0,99.9443,lite-v1,
+2026-12-18T07:30:34+00:00,JUP/USDC,500.0,10.81,9.05,1.77,499.4593,lite-v1,
+2026-12-18T07:30:34+00:00,JUP/USDC,2000.0,15.97,13.61,2.36,1996.8067,lite-v1,
+2026-12-18T07:30:34+00:00,BONK/USDC,100.0,5.01,0.0,9.19,99.9499,lite-v1,
+2026-12-18T07:30:34+00:00,BONK/USDC,500.0,8.28,0.0,10.84,499.5862,lite-v1,
+2026-12-18T07:30:34+00:00,BONK/USDC,2000.0,31.92,9.14,22.81,1993.6161,lite-v1,
+2026-12-18T07:30:34+00:00,JTO/USDC,100.0,65.7,51.82,13.95,99.343,lite-v1,
+2026-12-18T07:30:34+00:00,JTO/USDC,500.0,83.07,60.72,22.48,495.8465,lite-v1,
+2026-12-18T07:30:34+00:00,JTO/USDC,2000.0,139.46,88.67,51.25,1972.1071,lite-v1,
+2026-12-18T07:30:34+00:00,WIF/USDC,100.0,33.41,2.88,30.54,99.6659,lite-v1,
+2026-12-18T07:30:34+00:00,WIF/USDC,500.0,57.06,13.49,43.64,497.1469,lite-v1,
+2026-12-18T07:30:34+00:00,WIF/USDC,2000.0,71.84,21.05,50.9,1985.6323,lite-v1,
+2026-12-18T07:35:33+00:00,SOL/USDC,100.0,1.4,0.0,1.95,99.986,lite-v1,
+2026-12-18T07:35:33+00:00,SOL/USDC,500.0,2.2,0.0,2.61,499.8899,lite-v1,
+2026-12-18T07:35:33+00:00,SOL/USDC,2000.0,2.37,0.0,2.69,1999.5267,lite-v1,
+2026-12-18T07:35:33+00:00,JUP/USDC,100.0,10.99,8.72,2.28,99.8901,lite-v1,
+2026-12-18T07:35:33+00:00,JUP/USDC,500.0,16.59,11.23,5.37,499.1704,lite-v1,
+2026-12-18T07:35:33+00:00,JUP/USDC,2000.0,18.95,13.24,5.72,1996.2096,lite-v1,
+2026-12-18T07:35:33+00:00,BONK/USDC,100.0,4.24,0.28,3.96,99.9576,lite-v1,
+2026-12-18T07:35:33+00:00,BONK/USDC,500.0,9.11,3.56,5.56,499.5443,lite-v1,
+2026-12-18T07:35:33+00:00,BONK/USDC,2000.0,32.14,12.06,20.1,1993.5726,lite-v1,
+2026-12-18T07:35:33+00:00,JTO/USDC,100.0,66.05,58.21,7.89,99.3395,lite-v1,
+2026-12-18T07:35:33+00:00,JTO/USDC,500.0,83.67,66.87,16.91,495.8167,lite-v1,
+2026-12-18T07:35:33+00:00,JTO/USDC,2000.0,140.45,95.88,45.0,1971.9105,lite-v1,
+2026-12-18T07:35:33+00:00,WIF/USDC,100.0,33.15,17.42,15.75,99.6685,lite-v1,
+2026-12-18T07:35:33+00:00,WIF/USDC,500.0,58.08,28.61,29.56,497.096,lite-v1,
+2026-12-18T07:35:33+00:00,WIF/USDC,2000.0,72.96,36.07,37.03,1985.4083,lite-v1,
+2026-12-18T07:40:34+00:00,SOL/USDC,100.0,1.53,0.08,1.45,99.9847,lite-v1,
+2026-12-18T07:40:34+00:00,SOL/USDC,500.0,2.29,0.33,1.96,499.8854,lite-v1,
+2026-12-18T07:40:34+00:00,SOL/USDC,2000.0,2.59,0.4,2.19,1999.4828,lite-v1,
+2026-12-18T07:40:34+00:00,JUP/USDC,100.0,10.66,10.55,0.11,99.8934,lite-v1,
+2026-12-18T07:40:34+00:00,JUP/USDC,500.0,15.81,12.52,3.29,499.2096,lite-v1,
+2026-12-18T07:40:34+00:00,JUP/USDC,2000.0,17.72,13.99,3.74,1996.4554,lite-v1,
+2026-12-18T07:40:34+00:00,BONK/USDC,100.0,6.06,7.61,0.0,99.9394,lite-v1,
+2026-12-18T07:40:34+00:00,BONK/USDC,500.0,9.35,9.31,0.04,499.5326,lite-v1,
+2026-12-18T07:40:34+00:00,BONK/USDC,2000.0,23.13,10.45,12.69,1995.3745,lite-v1,
+2026-12-18T07:40:34+00:00,JTO/USDC,100.0,67.03,11.65,55.44,99.3297,lite-v1,
+2026-12-18T07:40:34+00:00,JTO/USDC,500.0,84.61,20.35,64.39,495.7693,lite-v1,
+2026-12-18T07:40:34+00:00,JTO/USDC,2000.0,140.31,47.64,93.11,1971.9387,lite-v1,
+2026-12-18T07:40:34+00:00,WIF/USDC,100.0,23.25,9.2,14.06,99.7675,lite-v1,
+2026-12-18T07:40:34+00:00,WIF/USDC,500.0,57.81,11.84,46.02,497.1096,lite-v1,
+2026-12-18T07:40:34+00:00,WIF/USDC,2000.0,72.02,20.61,51.51,1985.5959,lite-v1,
+2026-12-18T07:45:33+00:00,SOL/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,SOL/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,SOL/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,JUP/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,JUP/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,JUP/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,BONK/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,BONK/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,BONK/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,JTO/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,JTO/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,JTO/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,WIF/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,WIF/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:45:33+00:00,WIF/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,SOL/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,SOL/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,SOL/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,JUP/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,JUP/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,JUP/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,BONK/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,BONK/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,BONK/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,JTO/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,JTO/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,JTO/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,WIF/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,WIF/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:50:34+00:00,WIF/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,SOL/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,SOL/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,SOL/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,JUP/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,JUP/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,JUP/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,BONK/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,BONK/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,BONK/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,JTO/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,JTO/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,JTO/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,WIF/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,WIF/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T07:55:33+00:00,WIF/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,SOL/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,SOL/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,SOL/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,JUP/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,JUP/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,JUP/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,BONK/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,BONK/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,BONK/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,JTO/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,JTO/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,JTO/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,WIF/USDC,100.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,WIF/USDC,500.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-18T08:00:33+00:00,WIF/USDC,2000.0,,,,,,quote-v6: <urlopen error [Errno -5] No address associated with hostname>
